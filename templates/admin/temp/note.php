@@ -1,0 +1,1 @@
+<textarea class="input-note" name="note"></textarea>

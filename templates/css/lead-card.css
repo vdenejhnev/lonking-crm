@@ -1,0 +1,347 @@
+.lead-card {
+  position: relative;
+}
+
+.lead-card header {
+  height: 89px;
+}
+
+.lead-card h1 {
+  font-size: 24px;
+  font-weight: 400;
+  left: 6px;
+  line-height: 29px;
+  position: absolute;
+  top: -5px;
+}
+
+.lead-card .status {
+  font-size: 12px;
+  font-weight: 400;
+  left: 4px;
+  line-height: 15px;
+  position: absolute;
+  top: 30px;
+}
+
+.lead-card .lead-header-info {
+  display: flex;
+  color: #515151;
+  font-size: 12px;
+  font-weight: 400;
+  left: 3px;
+  line-height: 15px;
+  position: absolute;
+  top: 56px;
+}
+
+.lead-card .lead-header-info a {
+  padding-top: 5px;
+  color: #515151;
+}
+
+.lead-card .lead-header-info a:first-child {
+  padding-top: 0;
+  color: #515151;
+}
+
+.lead-card .lead-header-info .lead-header-info-col{
+  display: flex;
+  flex-direction: column;
+  margin-right: 15px;
+}
+
+.lead-card .lead-header-info .approved-lead-label {
+  display: flex;
+  flex-direction: row;
+}
+
+.lead-card .lead-header-info .approved-lead-label input[type=checkbox] {
+  opacity: 0;
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  top: 15px;
+  left: 0;
+  z-index: 2;
+}
+
+.lead-card .lead-header-info .approved-lead-label .custom-checkbox {
+  width: 13px;
+  height: 13px;
+  position: relative;
+  z-index: 1;
+  background-color: #d9d9d9;
+  box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 7px;
+}
+
+.lead-card .lead-header-info .approved-lead-label .custom-checkbox:after {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  background-image: url("/img/check.svg");
+  background-size: cover;
+  display: none;
+}
+
+.lead-card .lead-header-info .approved-lead-label input[type=checkbox]:checked ~ .custom-checkbox::after {
+  display: block;
+}
+
+.lead-card .lead-header-info .approved-lead-label input[type=checkbox]:disabled ~ .custom-checkbox::after {
+  display: block;
+}
+
+.lead-card .lead-header-info .approved-lead-label .label-data {
+  color: #000;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.lead-card .lead-header-info .approved-lead-label .label-data.approve {
+  color: #00840D;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* .lead-card .lead-header-info .approved-lead-label:before {
+  content: "";
+  display: block;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 3px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  transition: background .1s linear, border .1s linear;
+}
+
+.lead-card .lead-header-info .approved-lead-label:after {
+  content: "";
+  display: block;
+  width: 12px;
+  height: 12px;
+  background: url(https://htmlbase.ru/storage/app/media/checkbox/check.svg) no-repeat;
+  background-size: 12px 12px;
+  opacity: 0;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  z-index: 2;
+  transition: opacity .1s linear;
+}
+
+.lead-card .lead-header-info .approved-lead-label input{
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+}
+
+.lead-card .lead-header-info .approved-lead-label input:checked + .lead-card .lead-header-info .approved-lead-label:before {
+  background-color: #49d120;
+  border-color: #319612;
+}
+
+.lead-card .lead-header-info .approved-lead-label input:checked + .lead-card .lead-header-info .approved-lead-label:after {
+  opacity: 1;
+} */
+
+.lead-card .lead-header-info .approved-status {
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.lead-card .lead-header-info .approved-status.not-approved {
+  color: #EA8C00;
+}
+
+.lead-card .lead-header-info .approved-status.approved {
+  color: #00840D;
+}
+
+.lead-card .dealer {
+  text-decoration: underline;
+}
+
+.lead-card .dealer-company {
+  text-decoration: underline;
+  padding-top: 5px;
+}
+
+.lead-card .delete {
+  color: #FF0000;
+  font-size: 10px;
+  font-weight: 400;
+  left: 366px;
+  line-height: 12px;
+  position: absolute;
+  text-decoration-line: underline;
+  top: 58px;
+}
+
+.lead-card .delete::before {
+  content: "";
+  background: transparent url(/img/lead-card-delete.svg);
+  height: 12px;
+  left: -15px;
+  position: absolute;
+  top: 1px;
+  width: 10px;
+}
+
+.lead-card hr {
+  border: 1px solid #8C8C8C;
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.25);
+}
+
+.lead-card .lead-info {
+  margin-bottom: 25px;
+  margin-left: 2px;
+  margin-top: 6px;
+  table-layout: fixed;
+  width: 100%;
+}
+
+.lead-card .lead-info td {
+  padding-top: 8px;
+}
+
+.lead-card .lead-info td:first-child {
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 15px;
+}
+
+.lead-card .lead-info td:nth-child(2) {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.lead-card .lead-info .edit {
+  color: #447EED;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  padding-left: 25px;
+  position: relative;
+  text-decoration-line: underline;
+  top: -4px;
+}
+
+.lead-card .lead-info .edit::before {
+  content: "";
+  background: transparent url(/img/lead-card-edit.svg);
+  height: 18px;
+  left: 1px;
+  position: absolute;
+  top: -3px;
+  width: 18px;
+}
+
+.lead-card .lead-info .done-lead {
+  color: #447EED;
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  position: relative;
+  text-decoration-line: underline;
+  top: 22px;
+  left: -34px;
+}
+
+.lead-card .lead-info .done-lead::before {
+  content: "";
+  border: 0px solid #fff;
+  height: 13px;
+  width: 12.6px;
+  border-radius: 50%;
+  position: absolute;
+  background: #EB00FF;
+  left: -24px;
+}
+
+.lead-card .lead-info textarea {
+  background: rgb(234, 234, 234);
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  min-height: 59px;
+  padding: 8px;
+  resize: vertical;
+  width: 269px;
+}
+
+.lead-card .lead-info tr:last-child td {
+  padding-top: 22px;
+}
+
+.lead-card .collisions {
+  margin-left: 6px;
+  margin-top: 15px;
+  table-layout: fixed;
+  width: 100%;
+}
+
+.lead-card .collisions td {
+  padding-bottom: 11px;
+}
+
+.lead-card .collisions td:first-child {
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 15px;
+}
+
+.lead-card .collisions td:nth-child(2) {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  text-decoration-line: underline;
+  cursor: pointer;
+}
+
+.lead-card .collisions td:last-child {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.lead-card .save {
+  background: #CBCBCB;
+  border: none;
+  border-radius: 4px;
+  color: #FFFFFF;
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 47px;
+  margin-left: 6px;
+  margin-top: 18px;
+  padding: 0 41px;
+  text-align: center;
+}
+
+.popup-root {
+  padding: 2% 0 20px 268px;
+}
